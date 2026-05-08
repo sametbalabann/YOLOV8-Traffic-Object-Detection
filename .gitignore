@@ -1,0 +1,10 @@
+data/archive/train/images/
+data/archive/test/images/
+data/yolo_dataset/
+runs/yolov8m_mth423/weights/last.pt
+runs/yolov8m_mth423/train_batch*.jpg
+yolov8m.pt
+yolo26n.pt
+*.cache
+__pycache__/
+*.pyc
